@@ -1,5 +1,9 @@
 # latest-chrome-ua
 
+[![github-action](https://github.com/worm-holes/latest-chrome-ua-pypi/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/worm-holes/latest-chrome-ua-pypi/actions/workflows/publish.yml)
+[![license](https://img.shields.io/github/license/worm-holes/latest-chrome-ua-pypi.svg)](https://github.com/worm-holes/latest-chrome-ua-pypi/blob/main/LICENSE)
+[![pypi](https://img.shields.io/pypi/v/latest-chrome-ua.svg)](https://pypi.org/project/latest-chrome-ua)
+
 Get the latest Chrome version and a fresh Chrome User-Agent string, powered by
 the [worm-holes/syncers](https://modelscope.cn/models/worm-holes/syncers)
 version feed on ModelScope.
